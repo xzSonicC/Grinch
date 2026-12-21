@@ -1,0 +1,17 @@
+/build/
+/build-*/
+/agent/build/
+/dist/
+/.vs/
+/.idea/
+/CMakeUserPresets.json
+*.class
+*.obj
+*.pdb
+*.log
+*.buildlog
+/_miss.txt
+/dump16_35.txt
+/build_log.txt
+/inject_out.txt
+/launch_out.txt

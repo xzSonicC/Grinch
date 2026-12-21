@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "grinch_native",
+  "version": "1.0.1+mc1.21.11",
+  "name": "Grinch",
+  "description": "An ImGui client with a cosmetic HUD and activity modules for local worlds.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["grinch.fabric.GrinchClient"]
+  },
+  "mixins": ["grinch.fabric.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}

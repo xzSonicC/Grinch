@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "grinch.fabric.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["RenderSystemMixin", "MinecraftClientMixin", "CameraMixin", "EntityMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
